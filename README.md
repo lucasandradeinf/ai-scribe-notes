@@ -131,7 +131,6 @@ The frontend is organized by responsibility:
 
 ### 1. Clone the repository
 
-- ```bash
 - git clone <repo-url>
 
 ### 2. Backend Setup
@@ -194,4 +193,5 @@ The frontend is organized by responsibility:
 - Maintainable TypeScript code
 - Clear separation of responsibilities
 - Proper AI integration
+
 - Realistic healthcare workflow simulatio
